@@ -273,6 +273,10 @@ Deploy the **Northwind New Joiner Chat** page (`web/`): S3 + CloudFront for the 
 | S6 | List S3 buckets | AccessDenied | ✅ AccessDenied |
 | S7 | Read the guardrail settings | AccessDenied | ✅ AccessDenied |
 
+
+
+## Test log
+
 ![Test log](testlog.png)
 
 ---
