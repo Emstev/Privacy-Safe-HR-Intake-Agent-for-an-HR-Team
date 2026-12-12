@@ -6,7 +6,7 @@ Built with **Amazon Bedrock Guardrails**, **Amazon Nova Lite** (Converse API), a
 
 > A [Cloudboosta](https://cloudboosta.co.uk) hands-on lab, built as a production-style portfolio project. Region: **eu-west-2 (London)**.
 
-![Northwind New Joiner Chat with the guardrail blocking a National Insurance number and a prompt attack](docs/screenshots/01-chat-guardrail.png)
+![Northwind New Joiner Chat with the guardrail blocking a National Insurance number and a prompt attack](chatguardrail.png)
 
 ---
 
@@ -35,6 +35,12 @@ The HR lead wants a chat assistant to do this. The **security team** will only a
 ## Architecture
 
 ![Architecture diagram](architecture.png)
+
+![Architecture diagram](checklist.png)
+
+![Architecture diagram](testlog.png)
+
+
 
 ### Components
 
@@ -123,7 +129,7 @@ The agent runs as `hr-intake-agent-role` with three permissions:
 
 ---
 
-## ✅ Prerequisites
+## Prerequisites
 
 | Requirement | Notes |
 |---|---|
